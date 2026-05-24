@@ -1,0 +1,2 @@
+# Konstanta
+Konstanta first
